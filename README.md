@@ -17,7 +17,7 @@ FloatChat is a modern, interactive platform for exploring and analyzing ARGO oce
 
 - Node.js 18+ and npm/yarn/pnpm
 - Python 3.8+ (for some data processing scripts)
-- Supabase account (for database)
+- Supabase account (for database) 
 
 ### Installation
 
@@ -52,7 +52,6 @@ Start the development server:
 pnpm run dev:full
 ```
 
-This will start both the Next.js application and the MCP server.
 
 ## 🛠️ Tech Stack
 
